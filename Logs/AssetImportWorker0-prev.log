@@ -1,0 +1,2243 @@
+Using pre-set license
+Built from '6000.0/staging' branch; Version is '6000.0.28f1 (f336aca0cab5) revision 15939244'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Core' Language: 'en' Physical Memory: 16239 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.28f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/VR-Lab/Desktop/Arin folder/HandRotation
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+53879
+-job-worker-count
+3
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+Successfully changed project path to: C:/Users/VR-Lab/Desktop/Arin folder/HandRotation
+C:/Users/VR-Lab/Desktop/Arin folder/HandRotation
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [18932]  Target information:
+
+Player connection [18932]  * "[IP] 172.23.75.86 [Port] 0 [Flags] 2 [Guid] 2000396448 [EditorId] 2000396448 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2KIJ49T) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18932] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [18932] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 3
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.28f1 (f336aca0cab5)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.28f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/VR-Lab/Desktop/Arin folder/HandRotation/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1080 (ID=0x1b80)
+    Vendor:   NVIDIA
+    VRAM:     8059 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.28f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.28f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.28f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56452
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.28f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.013481 seconds.
+- Loaded All Assemblies, in  1.272 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.914 seconds
+Domain Reload Profiling: 2180ms
+	BeginReloadAssembly (273ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (412ms)
+	RebuildNativeTypeToScriptingClass (72ms)
+	initialDomainReloadingComplete (177ms)
+	LoadAllAssembliesAndSetupDomain (332ms)
+		LoadAssemblies (267ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (326ms)
+			TypeCache.Refresh (323ms)
+				TypeCache.ScanAssembly (296ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (915ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (827ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (55ms)
+			SetLoadedEditorAssemblies (8ms)
+			BeforeProcessingInitializeOnLoad (14ms)
+			ProcessInitializeOnLoadAttributes (520ms)
+			ProcessInitializeOnLoadMethodAttributes (221ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  2.137 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.114 seconds
+Domain Reload Profiling: 3245ms
+	BeginReloadAssembly (1939ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (12ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (80ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (44ms)
+	LoadAllAssembliesAndSetupDomain (41ms)
+		LoadAssemblies (229ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (28ms)
+			TypeCache.Refresh (16ms)
+				TypeCache.ScanAssembly (9ms)
+			BuildScriptInfoCaches (4ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (1115ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (639ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (59ms)
+			ProcessInitializeOnLoadAttributes (389ms)
+			ProcessInitializeOnLoadMethodAttributes (66ms)
+			AfterProcessingInitializeOnLoad (116ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 314 unused Assets / (83.1 KB). Loaded Objects now: 915.
+Memory consumption went from 81.8 MB to 81.7 MB.
+Total: 7.321100 ms (FindLiveObjects: 0.098200 ms CreateObjectMapping: 0.034700 ms MarkObjects: 6.960000 ms  DeleteObjects: 0.226700 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 6486373.500628 seconds.
+  path: Assets/Scripts
+  artifactKey: Guid(6b11c4818cfa290449fd835aa76dee11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts using Guid(6b11c4818cfa290449fd835aa76dee11) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4c4261f8b7a7cc921af9b3af32f9a298') in 0.0133188 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Scripts/DataRecorder.cs
+  artifactKey: Guid(d0785236576c80f43ab9d91ad2eae555) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/DataRecorder.cs using Guid(d0785236576c80f43ab9d91ad2eae555) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4a5555ce412bf2b27d5979860f2f1a11') in 0.001612 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.205052 seconds.
+  path: Assets/Scripts/Encoderreceiver.cs
+  artifactKey: Guid(10654fdcaad7a46409511e0ada0f3ec7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/Encoderreceiver.cs using Guid(10654fdcaad7a46409511e0ada0f3ec7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '76af8d6367e715f88169bb21387453e9') in 0.0005971 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.509688 seconds.
+  path: Assets/Scripts/ExperimentManager.cs
+  artifactKey: Guid(3153751096e089644a9734f40d79d2d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/ExperimentManager.cs using Guid(3153751096e089644a9734f40d79d2d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3ba1abc2b4ceb80263cf1f619eadd304') in 0.0007467 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.436479 seconds.
+  path: Assets/Hands_Pack/Hands_Scene.unity
+  artifactKey: Guid(207f81d9c6721cf4bbb1f2859d099c36) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Hands_Pack/Hands_Scene.unity using Guid(207f81d9c6721cf4bbb1f2859d099c36) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cf94a6e45c3b9871d129ca22f94baf0b') in 0.3103077 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000860 seconds.
+  path: Assets/Plugins/RootMotion/Import Assembly Definitions.unitypackage
+  artifactKey: Guid(32513d4025d1ab645bd5236e084c926d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Import Assembly Definitions.unitypackage using Guid(32513d4025d1ab645bd5236e084c926d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6138b15b340502c653f5b2e3b683d4ef') in 0.0137387 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Hands_Pack/Mesh/Hand_Left.FBX
+  artifactKey: Guid(1a6dd91c88bb59d4aafb3ea98cfe5560) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Hands_Pack/Mesh/Hand_Left.FBX using Guid(1a6dd91c88bb59d4aafb3ea98cfe5560) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3d20ab747d3a8e062a5ad45d9de6d82f') in 0.2784647 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 58
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Plugins/RootMotion/Shared Scripts/Warning.cs
+  artifactKey: Guid(c1a06ee7b207c4743876a042752f325b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Scripts/Warning.cs using Guid(c1a06ee7b207c4743876a042752f325b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fd8a4f42cd9e0349f60cc0b96b7050d6') in 0.0279678 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/ConstraintsInspector.cs
+  artifactKey: Guid(b9903cbc6483347caadff80dc461c23f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/ConstraintsInspector.cs using Guid(b9903cbc6483347caadff80dc461c23f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e13e12d5205005e42c1a20389a2d76e8') in 0.040038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scenes/RightHand.unity
+  artifactKey: Guid(24b3bd37157e4c44cacd2ad42e0ee43b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/RightHand.unity using Guid(24b3bd37157e4c44cacd2ad42e0ee43b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fed86f412b5e3f9fe064c36a7b6f26b5') in 0.0144878 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Hands_Pack/Materials/Hands_Standard.mat
+  artifactKey: Guid(6034fc0c7655c9645833d4898017c2f7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Hands_Pack/Materials/Hands_Standard.mat using Guid(6034fc0c7655c9645833d4898017c2f7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ae2e970fee1860c637aa6c6625c4392c') in 0.0743215 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/Shared Scripts/LazySingleton.cs
+  artifactKey: Guid(38a253ce1de8036419e9f6c792893d7e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Scripts/LazySingleton.cs using Guid(38a253ce1de8036419e9f6c792893d7e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2e2468ebedd207abfc5f2b2021d13e50') in 0.0372274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/Shared Scripts/V3Tools.cs
+  artifactKey: Guid(9a422d0570aa54fb39eb5ace0e12a4ed) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Scripts/V3Tools.cs using Guid(9a422d0570aa54fb39eb5ace0e12a4ed) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd6c431221ea8a2db0e5d1d437597436d') in 0.0235787 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/RotationLimitAngleInspector.cs
+  artifactKey: Guid(c1549de5f5a6641758443bebbd5eb733) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/RotationLimitAngleInspector.cs using Guid(c1549de5f5a6641758443bebbd5eb733) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '82ae2d53bce1243b094c0287222c57a0') in 0.0302915 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001751 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/IKInspector.cs
+  artifactKey: Guid(00e26cb6b10c641c49833ea4316e25cf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/IKInspector.cs using Guid(00e26cb6b10c641c49833ea4316e25cf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a6fbb87b622c99cdd28643113ebed55d') in 0.0351376 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000323 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/InteractionTargetInspector.cs
+  artifactKey: Guid(244e0878f45b6442cac28a34942f9ac3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/InteractionTargetInspector.cs using Guid(244e0878f45b6442cac28a34942f9ac3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '12447639cb7f3b5dfe7a8d1521832d9c') in 0.0174697 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverFullBodyInspector.cs
+  artifactKey: Guid(9a32242b195b44820b383881d973c731) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverFullBodyInspector.cs using Guid(9a32242b195b44820b383881d973c731) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'edd069c7b93fc9e96c00ab8a1b47252c') in 0.0098114 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Plugins/RootMotion/Editor/Shared Scripts/InspectorCommentDrawer.cs
+  artifactKey: Guid(c87de0c0b96012c43b2684edd36e3289) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/Shared Scripts/InspectorCommentDrawer.cs using Guid(c87de0c0b96012c43b2684edd36e3289) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '551c61a68100fe0e180a660e9d669c8f') in 0.019671 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001115 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverTrigonometricInspector.cs
+  artifactKey: Guid(3474539eeb23c491fbd6a10e0951ce9d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverTrigonometricInspector.cs using Guid(3474539eeb23c491fbd6a10e0951ce9d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3e500444d742ef70d43f0eed4ca0a591') in 0.0194135 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000177 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/BipedIKSolversInspector.cs
+  artifactKey: Guid(0569aef68e5c24672b37607a948d3c92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/BipedIKSolversInspector.cs using Guid(0569aef68e5c24672b37607a948d3c92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '151352623d20b4aa7279a7946e333e45') in 0.0280874 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000187 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/FinalIK Change Log.pdf
+  artifactKey: Guid(e7b02201a6e3c416cad2e367877dacc7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/FinalIK Change Log.pdf using Guid(e7b02201a6e3c416cad2e367877dacc7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '74adb45da2813b40f6b2789b781bf184') in 0.006487 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000687 seconds.
+  path: Assets/Plugins/RootMotion/Shared Scripts/Hierarchy.cs
+  artifactKey: Guid(3a3d07bf34b8e46d69638784c913e10a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Scripts/Hierarchy.cs using Guid(3a3d07bf34b8e46d69638784c913e10a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '70b8eecc7464a2e75c62e0cdc110025f') in 0.0077389 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000102 seconds.
+  path: Assets/Hands_Pack/Mesh/Materials/final_arm2_baseTexBaked.mat
+  artifactKey: Guid(74d121fdf5b3f0e449af125ea0711ea8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Hands_Pack/Mesh/Materials/final_arm2_baseTexBaked.mat using Guid(74d121fdf5b3f0e449af125ea0711ea8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8a67866aec7d984263affb6c1b873984') in 0.4560897 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/FABRIK Icon.png
+  artifactKey: Guid(1ccc9218a62cd44dda0ddb5fa15c62cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/FABRIK Icon.png using Guid(1ccc9218a62cd44dda0ddb5fa15c62cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '774dfec41b71239a036dc7ddfbde2675') in 0.3128937 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000061 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/InteractionObject Icon.png
+  artifactKey: Guid(9e5cf919254ee4d6bb9ccd7dc1b4bebd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/InteractionObject Icon.png using Guid(9e5cf919254ee4d6bb9ccd7dc1b4bebd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8409e54f3da77520ebd241dfdd5eb962') in 0.0334629 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000177 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/InteractionSystem Icon.png
+  artifactKey: Guid(5e7cd1ffcb3304ceba342d37416ceb2c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/InteractionSystem Icon.png using Guid(5e7cd1ffcb3304ceba342d37416ceb2c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a821ae1a4603d235a6742edd630fca2d') in 0.0307688 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/Shared Scripts/LayerMaskExtensions.cs
+  artifactKey: Guid(9bbb833ec06b64849830a149f1e7b7e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Scripts/LayerMaskExtensions.cs using Guid(9bbb833ec06b64849830a149f1e7b7e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '34ad42ba43d20328671b9fb6ac574845') in 0.013132 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverFullBodyBipedInspector.cs
+  artifactKey: Guid(533c5d8f60bd14648a10c7c1ad3f9ee5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverFullBodyBipedInspector.cs using Guid(533c5d8f60bd14648a10c7c1ad3f9ee5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0fdbd070dd6585f4469dade9d74a8638') in 0.0094338 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000408 seconds.
+  path: Assets/Plugins/RootMotion/Editor/Shared Scripts/Inspector.cs
+  artifactKey: Guid(c18519ac3faf848ca878cd0509c4ce8c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/Shared Scripts/Inspector.cs using Guid(c18519ac3faf848ca878cd0509c4ce8c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '81e552aac07fcde6c4bcfd586166efa8') in 0.017692 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/FABRIKRootInspector.cs
+  artifactKey: Guid(97f4f303b23be42ddabd838850dd9c03) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/FABRIKRootInspector.cs using Guid(97f4f303b23be42ddabd838850dd9c03) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3122e02f0fdb323f94db4ec419baf364') in 0.0131898 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/AimPoserInspector.cs
+  artifactKey: Guid(079587d3635eb48c3a5c0d57f8c3cc6f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/AimPoserInspector.cs using Guid(079587d3635eb48c3a5c0d57f8c3cc6f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '922bdf78b6ca98db6c063c8c3cd1653a') in 0.0195602 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/BipedIKInspector.cs
+  artifactKey: Guid(f5864bb0a05eb491697063685c4d6cb3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/BipedIKInspector.cs using Guid(f5864bb0a05eb491697063685c4d6cb3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e0501ceb01ddcfc75913ade34b59be04') in 0.0121771 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000398 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/InteractionTarget Icon.png
+  artifactKey: Guid(706b88054f06c4e83ad5f34217bedea3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/InteractionTarget Icon.png using Guid(706b88054f06c4e83ad5f34217bedea3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '168fea16ccfa84bf0a76e68ef019b740') in 0.0490393 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000318 seconds.
+  path: Assets/Plugins/RootMotion/Baker/_DEMOS/Humanoid Baker.unity
+  artifactKey: Guid(0bd8d9a8cbacde343967c95c4458318e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Baker/_DEMOS/Humanoid Baker.unity using Guid(0bd8d9a8cbacde343967c95c4458318e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3b2f1bf8fc12254bec3503d3f978eecb') in 0.0188686 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Plugins/RootMotion/Shared Scripts/DemoGUIMessage.cs
+  artifactKey: Guid(b527358a3a7e442d3b6f2f52806aac84) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Scripts/DemoGUIMessage.cs using Guid(b527358a3a7e442d3b6f2f52806aac84) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1f30cf5966791d594bc2f0e6a11d21c2') in 0.0448245 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000638 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/AimIK Icon.png
+  artifactKey: Guid(14a4d69b319a04b75bb03f351a174cec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/AimIK Icon.png using Guid(14a4d69b319a04b75bb03f351a174cec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e95832612eb1ead4006911c469faf4d3') in 0.0273706 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Hands_Pack/Hands_Scene/LightingData.asset
+  artifactKey: Guid(b2f3d1300f689514f9b2b589ad7342eb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Hands_Pack/Hands_Scene/LightingData.asset using Guid(b2f3d1300f689514f9b2b589ad7342eb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5ce1501c8e6224fcaad1b8cd33f8d742') in 0.0648155 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Components/FABRIK.cs
+  artifactKey: Guid(52af154b35b9e48af96507346dc649ba) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Components/FABRIK.cs using Guid(52af154b35b9e48af96507346dc649ba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd20f658ecadcf59a53d012675abf87c7') in 0.025379 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Components/LegIK.cs
+  artifactKey: Guid(d45baccdcad47264da4758094969d5d5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Components/LegIK.cs using Guid(d45baccdcad47264da4758094969d5d5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '317e2ab598065f4c0d601772d6298029') in 0.0145626 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/LimbIK Icon.png
+  artifactKey: Guid(e747b4712fd43444ab8213b7ff4c089b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/LimbIK Icon.png using Guid(e747b4712fd43444ab8213b7ff4c089b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '78eaa0e386455f0dbd2bd73ba0bb4445') in 0.026843 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/RotationLimitPolygonal Icon.png
+  artifactKey: Guid(03a93cc74a1364909b1ddd071896ad75) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/RotationLimitPolygonal Icon.png using Guid(03a93cc74a1364909b1ddd071896ad75) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5908b294d62ba6fafc47a14dddb2b266') in 0.0318038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/LookAtIK Icon.png
+  artifactKey: Guid(dc3f34dec09f54c4d8a48bf1a653b179) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/LookAtIK Icon.png using Guid(dc3f34dec09f54c4d8a48bf1a653b179) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4dcf54a29856d3067e69e8e82a4feb0b') in 0.039099 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Components/FABRIKRoot.cs
+  artifactKey: Guid(6fb82f19cc3ce412892b525300de1141) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Components/FABRIKRoot.cs using Guid(6fb82f19cc3ce412892b525300de1141) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9f028968c64a2edc33b8958252bd301c') in 0.020058 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Plugins/RootMotion/Shared Scripts/BipedLimbOrientations.cs
+  artifactKey: Guid(1bdb26a92391749189aae4c5290f8395) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Scripts/BipedLimbOrientations.cs using Guid(1bdb26a92391749189aae4c5290f8395) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ff5da02f768daa9e327d1cd31014f5d2') in 0.0392779 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000882 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverFABRIKRootInspector.cs
+  artifactKey: Guid(47b6cc68611af428d82361a2eb3d8505) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverFABRIKRootInspector.cs using Guid(47b6cc68611af428d82361a2eb3d8505) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7d67a05f825ae9923dce16a0b178cb2e') in 0.0143781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/RotationLimitHingeInspector.cs
+  artifactKey: Guid(9c6dcd6b6b7a74dd6b1ef5428b42217b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/RotationLimitHingeInspector.cs using Guid(9c6dcd6b6b7a74dd6b1ef5428b42217b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5daf2e02eacdc498370d595735f24a39') in 0.0261977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000279 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Finger Rig/FingerRig.cs
+  artifactKey: Guid(ee545149746b44547897f32030465e57) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Finger Rig/FingerRig.cs using Guid(ee545149746b44547897f32030465e57) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '51b02ebd5e839352057d2d2c3c5121c9') in 0.0957079 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/FABRIKInspector.cs
+  artifactKey: Guid(35028d751824a4378ab31047db78a4ac) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/FABRIKInspector.cs using Guid(35028d751824a4378ab31047db78a4ac) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ef10a3243524a8d08518d2057fcd39f0') in 0.0483407 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000207 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/RotationLimitAngle Icon.png
+  artifactKey: Guid(7e0729a4bf8e24db994fb1390c510a4e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/RotationLimitAngle Icon.png using Guid(7e0729a4bf8e24db994fb1390c510a4e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a8420f2eddb4c23b75a212003111e65a') in 0.0447519 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/InteractionTriggerInspector.cs
+  artifactKey: Guid(873f095e66d4c4a1cad1da5353934f00) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/InteractionTriggerInspector.cs using Guid(873f095e66d4c4a1cad1da5353934f00) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4926ab2c42138834e07698653e9d9f88') in 0.0168636 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKEffector.cs
+  artifactKey: Guid(02c7adf75b099410fa394db3cdbd7137) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKEffector.cs using Guid(02c7adf75b099410fa394db3cdbd7137) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '447a0dd8956c2cf63f01672df3458d33') in 0.0238302 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKMappingLimb.cs
+  artifactKey: Guid(ef3f7e989de854a09aaf17ab4f391645) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKMappingLimb.cs using Guid(ef3f7e989de854a09aaf17ab4f391645) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fa3f746ed5f263d6778867f89aa5f383') in 0.0141341 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverCCD.cs
+  artifactKey: Guid(6380e07d356e34385a1e05bae6967fcc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverCCD.cs using Guid(6380e07d356e34385a1e05bae6967fcc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '662256a2dceaadce082afff9849b869d') in 0.0325827 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/FBIKChain.cs
+  artifactKey: Guid(d18c3d1b5f0274264811ca0b290c1c26) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/FBIKChain.cs using Guid(d18c3d1b5f0274264811ca0b290c1c26) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6b466910f94b6be6c746042c2cf54614') in 0.0161049 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Components/TrigonometricIK.cs
+  artifactKey: Guid(76b6217e3524c44358e310a531792c50) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Components/TrigonometricIK.cs using Guid(76b6217e3524c44358e310a531792c50) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c9d2ab7cd3d20a1148770d2fb6b2e04e') in 0.0136757 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverTrigonometric.cs
+  artifactKey: Guid(23a7ead232727430e926213345415822) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverTrigonometric.cs using Guid(23a7ead232727430e926213345415822) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a83dcde9d6926a661bea28c3cf354f52') in 0.0404443 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverArm.cs
+  artifactKey: Guid(d3c8b68f5bcd81b41913fb93e0f5526d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverArm.cs using Guid(d3c8b68f5bcd81b41913fb93e0f5526d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1396404fe314063e927809b600f92455') in 0.0124157 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverVR.cs
+  artifactKey: Guid(bb2326f82d9db4d968a05d743aeea69d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverVR.cs using Guid(bb2326f82d9db4d968a05d743aeea69d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b61397a84867abc6e921dcbfba6c78cd') in 0.0092523 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.011177 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverVRArm.cs
+  artifactKey: Guid(f490a683bef204445a10e96a5f719bad) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverVRArm.cs using Guid(f490a683bef204445a10e96a5f719bad) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7d0adadbb29852ea1d89135e771b20c5') in 0.0460128 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.002280 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/FABRIKChain.cs
+  artifactKey: Guid(c9a2b10b17d604bb2a4d1bff880fc61a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/FABRIKChain.cs using Guid(c9a2b10b17d604bb2a4d1bff880fc61a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a58dc48dfa5da2012d213b7ed2087230') in 0.039847 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Constraints/Constraint.cs
+  artifactKey: Guid(c7e377232abb249ed8b4ef7d7ae933e7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Constraints/Constraint.cs using Guid(c7e377232abb249ed8b4ef7d7ae933e7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e7e98a1dcf9058bfb3cad1dabde6304c') in 0.0155907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/LookAtIKInspector.cs
+  artifactKey: Guid(76c03a228cc7d4cfab5b65bf55ca89a0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/LookAtIKInspector.cs using Guid(76c03a228cc7d4cfab5b65bf55ca89a0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0b14ed3cfd11e9d9559d041dcd1c1273') in 0.0449687 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000457 seconds.
+  path: Assets/Scripts/ExperimentManager.cs
+  artifactKey: Guid(3153751096e089644a9734f40d79d2d3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/ExperimentManager.cs using Guid(3153751096e089644a9734f40d79d2d3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '38b0754c4f487f478dc31c68195bdfcc') in 0.1491573 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverVRUtilities.cs
+  artifactKey: Guid(16c601bf2e7a39247856d2c8521cbe4d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverVRUtilities.cs using Guid(16c601bf2e7a39247856d2c8521cbe4d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'db4c6b725017c0b5a59f1168c78b8eec') in 0.0516333 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.045986 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/TwistRelaxer.cs
+  artifactKey: Guid(e561d2b0d3d2241fd9bc4929a8f64b7f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/TwistRelaxer.cs using Guid(e561d2b0d3d2241fd9bc4929a8f64b7f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aa00e0876911841a70bd93ca69ee0c3e') in 0.0385984 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/InteractionSystem/InteractionTarget.cs
+  artifactKey: Guid(4c15924752853459490d29011ba18d1d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/InteractionSystem/InteractionTarget.cs using Guid(4c15924752853459490d29011ba18d1d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '40ed9e3059eb6981ca355d769e5eee5c') in 0.023166 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/InteractionSystem/InteractionObject.cs
+  artifactKey: Guid(41f425a4a83914b04af3f1642c000f5d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/InteractionSystem/InteractionObject.cs using Guid(41f425a4a83914b04af3f1642c000f5d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6fbdc4ac2fc44c1db90bbfc68097f2e9') in 0.0153319 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Rotation Limits/RotationLimit.cs
+  artifactKey: Guid(197a3a7b95f0e4ac48f171363db95b5b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Rotation Limits/RotationLimit.cs using Guid(197a3a7b95f0e4ac48f171363db95b5b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7b5f61fd5a0feb9d52450f50e1a9d729') in 0.0077977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Posers/UniversalPoser.cs
+  artifactKey: Guid(6c38faaae4d939647ae12f04b96e8ef3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Posers/UniversalPoser.cs using Guid(6c38faaae4d939647ae12f04b96e8ef3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd2a165dc36349c6afc738648ff7c6bf0') in 0.0134571 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000289 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/InteractionSystem/InteractionTrigger.cs
+  artifactKey: Guid(271d39b80226e4699829647c96a98758) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/InteractionSystem/InteractionTrigger.cs using Guid(271d39b80226e4699829647c96a98758) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '056e3730baaad660ddd816180fdfdeb3') in 0.0190054 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Posers/GenericPoser.cs
+  artifactKey: Guid(dd754e329e5ea4f139b08b9271641e12) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Posers/GenericPoser.cs using Guid(dd754e329e5ea4f139b08b9271641e12) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f0b28d494a3e826e63f5f7a249dccb7f') in 0.0149908 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Rotation Limits/RotationLimitAngle.cs
+  artifactKey: Guid(45281828b4c9247558c7c695124d6877) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Rotation Limits/RotationLimitAngle.cs using Guid(45281828b4c9247558c7c695124d6877) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '408820af838a1056fe81c30a9ea86739') in 0.0261736 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/FBBIKHeadEffector.cs
+  artifactKey: Guid(ebbd066464934494f896947690872ad4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/FBBIKHeadEffector.cs using Guid(ebbd066464934494f896947690872ad4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4065688ac4d3b0e1bc0cc50e80a123f2') in 0.0252933 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/IKEffectorInspector.cs
+  artifactKey: Guid(f11a75612fdb244758156ae2d26a95ec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/IKEffectorInspector.cs using Guid(f11a75612fdb244758156ae2d26a95ec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '727a0818660804be719587396eb6639e') in 0.0191125 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/Mapping Icon.png
+  artifactKey: Guid(8e949b7451d544077b75cb3246f9f739) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/Mapping Icon.png using Guid(8e949b7451d544077b75cb3246f9f739) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '121a83e3e0143764478e9477ef3c4945') in 0.0281523 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverLegInspector.cs
+  artifactKey: Guid(b8601eb42d45b294dba88abac3e27d24) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverLegInspector.cs using Guid(b8601eb42d45b294dba88abac3e27d24) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2d24e241323d48bad5aea935c5981061') in 0.0171162 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/IKExecutionOrderInspector.cs
+  artifactKey: Guid(e2d73247f9c4b4190a30f8e4cc054bc5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/IKExecutionOrderInspector.cs using Guid(e2d73247f9c4b4190a30f8e4cc054bc5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c6d44421ff24cbd876408c901e7023e') in 0.0685609 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000374 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/DoxygenManualFinalIK.cs
+  artifactKey: Guid(2ad7f440b73d8470b959b7c9fb12fcfb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/DoxygenManualFinalIK.cs using Guid(2ad7f440b73d8470b959b7c9fb12fcfb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6ed6a2102606f1817fd9ebf0b5daee6a') in 0.0171117 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000560 seconds.
+  path: Assets/Plugins/RootMotion/Editor/Shared Scripts/CommentsInspector.cs
+  artifactKey: Guid(c93e61235cb3cad45aec1688c1990eff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/Shared Scripts/CommentsInspector.cs using Guid(c93e61235cb3cad45aec1688c1990eff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9965b60743eee13d15bd803e71292ea0') in 0.0211327 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Constraints/ConstraintPosition.cs
+  artifactKey: Guid(071793b8887c44ddda2d9dc3a0525167) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Constraints/ConstraintPosition.cs using Guid(071793b8887c44ddda2d9dc3a0525167) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e1868d63bbc51dab8a31234da8cfe681') in 0.0141429 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/HitReaction.cs
+  artifactKey: Guid(6acf54e73e0704cd79c7669317e0cd14) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/HitReaction.cs using Guid(6acf54e73e0704cd79c7669317e0cd14) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9da76476dfed33e69859f23623933352') in 0.0368978 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/ShoulderRotator.cs
+  artifactKey: Guid(a48af8ef2fd147446af3c65186a1cd9e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/ShoulderRotator.cs using Guid(a48af8ef2fd147446af3c65186a1cd9e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '04a8a4be31a34b04713c55035b3f43f2') in 0.0131328 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/PenetrationAvoidance.cs
+  artifactKey: Guid(0095dcee0a4564ca993da4df9dfb070e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/PenetrationAvoidance.cs using Guid(0095dcee0a4564ca993da4df9dfb070e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c802d6ed7f7590f7de10643b5fa55fc9') in 0.0094968 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/VRIKLODController.cs
+  artifactKey: Guid(1158802e47cf684439400e5c8e03cba9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/VRIKLODController.cs using Guid(1158802e47cf684439400e5c8e03cba9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '97c741d7ee8957b6706938a714aa8212') in 0.0181547 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/VRIK Animated Locomotion.controller
+  artifactKey: Guid(78f02360f31c1a547b937559d34b03b1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/VRIK Animated Locomotion.controller using Guid(78f02360f31c1a547b937559d34b03b1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd6ade391b434e6b589087db40c7fe82d') in 0.5618371 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 23
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Mid Air 2.fbx
+  artifactKey: Guid(f7b6954ec8fb0de4cbe60b244d54f758) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Mid Air 2.fbx using Guid(f7b6954ec8fb0de4cbe60b244d54f758) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6023405707be9092a272beb4a133df33') in 0.9943119 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 477
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000828 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/AimPoser.cs
+  artifactKey: Guid(4267160fb35f54254be87414e585c1a7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/AimPoser.cs using Guid(4267160fb35f54254be87414e585c1a7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c0c1641fe5cefc875f268dcd7a27d0f9') in 0.027262 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000206 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Idles.fbx
+  artifactKey: Guid(d556ab52e17604958b19876c5f242758) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Idles.fbx using Guid(d556ab52e17604958b19876c5f242758) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c137e57c3546c20de7ab2f11298981c2') in 0.2802008 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 475
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Upperbody Swing Prop.FBX
+  artifactKey: Guid(232d9db43d7e44df6b433d7b4a3c1e0f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Upperbody Swing Prop.FBX using Guid(232d9db43d7e44df6b433d7b4a3c1e0f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '29c087a2d0ad769160c2cdd6aaeab7fc') in 0.062425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 113
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Dying 2.controller
+  artifactKey: Guid(a598b804d995fc344a7be78aeb63e040) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Dying 2.controller using Guid(a598b804d995fc344a7be78aeb63e040) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a9e740d9ddec59e58879ba90ff27225c') in 0.0307323 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.003492 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Walk.FBX
+  artifactKey: Guid(739b2627204c24240aa40c4f67f59d0e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Walk.FBX using Guid(739b2627204c24240aa40c4f67f59d0e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1054927ad0f669323b94b165f7f6c368') in 0.7742905 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 122
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000100 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Dying.controller
+  artifactKey: Guid(184fe8fdc0f354309aa0caa25509fba7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Dying.controller using Guid(184fe8fdc0f354309aa0caa25509fba7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ace864966936525fb599dd2934e54402') in 0.042232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Idle.controller
+  artifactKey: Guid(faed11bba652f41a1994daac6de46ca8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Idle.controller using Guid(faed11bba652f41a1994daac6de46ca8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a1b8ba4361e7e121ae9614d9f4f2771c') in 0.0131885 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Walk Turn Sharp.fbx
+  artifactKey: Guid(de3b14b850aae314a89ad6280b2e3321) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Walk Turn Sharp.fbx using Guid(de3b14b850aae314a89ad6280b2e3321) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f03a51bb3ea48c03ef5cf6d2fb3161bd') in 0.2470011 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 160
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Third Person.controller
+  artifactKey: Guid(c320c9728d1b84123bc557181a9ac398) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Third Person.controller using Guid(c320c9728d1b84123bc557181a9ac398) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '26d9e91c6e134293905e0cb569b783bd') in 0.1498928 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 58
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/CCDBendGoal.cs
+  artifactKey: Guid(285f2e66b1fe97b4797ef0cb776a5682) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/CCDBendGoal.cs using Guid(285f2e66b1fe97b4797ef0cb776a5682) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ddd910189caafc6a12b62a817cc874d0') in 0.0205193 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000895 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Aiming System.controller
+  artifactKey: Guid(862215ce0634945408572dc04fc065cd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Aiming System.controller using Guid(862215ce0634945408572dc04fc065cd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '711c5db7f3b45d73640d9ee96637a335') in 0.0459062 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/AimController.cs
+  artifactKey: Guid(c9df7d42e7cb1a54a8eb68e9e9f0dc68) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/AimController.cs using Guid(c9df7d42e7cb1a54a8eb68e9e9f0dc68) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fb41fc2a148e7b25a95a14ec42bad499') in 0.0269902 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001631 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/Recoil.cs
+  artifactKey: Guid(2c613189034e145e5abecee53af1ce0e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/Recoil.cs using Guid(2c613189034e145e5abecee53af1ce0e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3573863646d89284f493106da275ec7f') in 0.0156343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.002278 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Soccer Kick.controller
+  artifactKey: Guid(290a56593a2654fb88d314b6b7d94b9b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Soccer Kick.controller using Guid(290a56593a2654fb88d314b6b7d94b9b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'de50b3984f550fd89997f2311c7f925a') in 0.0220635 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_Integration/Playmaker (Unity 2017.4.28f1, PlayMaker 1.9.0).unitypackage
+  artifactKey: Guid(0512c18ad5403428db876010796c1cda) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_Integration/Playmaker (Unity 2017.4.28f1, PlayMaker 1.9.0).unitypackage using Guid(0512c18ad5403428db876010796c1cda) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1c7abe0d151adc2ba9d055976bd04820') in 0.0154754 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Mid Air 3.fbx
+  artifactKey: Guid(25275a2ff07f278408cfa0a8ff8ebce9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Mid Air 3.fbx using Guid(25275a2ff07f278408cfa0a8ff8ebce9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f05382d9b8cf92c7e95d5ba3844edd9a') in 0.1651032 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 190
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Viking.controller
+  artifactKey: Guid(18b91571c77f947359acd20021fc9cc2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Viking.controller using Guid(18b91571c77f947359acd20021fc9cc2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9761d15b0c81bed75bdccda4e67f8501') in 0.0208202 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Physics Materials/Normal.physicMaterial
+  artifactKey: Guid(9fea306c83f100f4a92a745992199a2f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Physics Materials/Normal.physicMaterial using Guid(9fea306c83f100f4a92a745992199a2f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '236adb625abcd99f81ff556d2dbefa9e') in 0.0249344 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.201806 seconds.
+  path: Assets/Plugins/RootMotion/Baker/Scripts/Animation Modifiers/AnimationModifierStack.cs
+  artifactKey: Guid(addea154dd3a3e442abb7c12a65ebf8e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Baker/Scripts/Animation Modifiers/AnimationModifierStack.cs using Guid(addea154dd3a3e442abb7c12a65ebf8e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '102ac33975fb25825f5f5d493a658020') in 0.0599988 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001205 seconds.
+  path: Assets/Plugins/RootMotion/Editor/Baker/Helpers/SaveClipFolderPanel.cs
+  artifactKey: Guid(7edb6cbf0a3b9924d8f631c4c00fd38a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/Baker/Helpers/SaveClipFolderPanel.cs using Guid(7edb6cbf0a3b9924d8f631c4c00fd38a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '10d3a02efffbe414d4cfb0525a5d6d5e') in 0.0869791 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.005843 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FABRIK/FABRIK 2D.unity
+  artifactKey: Guid(d9b0b114fa9cf4420831389d6b453b5a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FABRIK/FABRIK 2D.unity using Guid(d9b0b114fa9cf4420831389d6b453b5a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '18502b8eda93138b8358d749c05a1356') in 0.0193957 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000362 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Amplifier.unity
+  artifactKey: Guid(1a221864c2d4141cfab6c79846565174) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Amplifier.unity using Guid(1a221864c2d4141cfab6c79846565174) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '234448abb45d39be5080be3e387f0434') in 0.2726416 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000825 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Baker/Humanoid Baker (AimIK).unity
+  artifactKey: Guid(00987384d60623849896282c10c1246a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Baker/Humanoid Baker (AimIK).unity using Guid(00987384d60623849896282c10c1246a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4cafa6fa6673077668f6f7331b70365a') in 0.0542133 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000390 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/CCD IK.unity
+  artifactKey: Guid(7cdefd61256654a66ba209970153a134) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/CCD IK.unity using Guid(7cdefd61256654a66ba209970153a134) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '516fbc35c82463e77e50332b05491586') in 0.0246793 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/CCDStretch.cs
+  artifactKey: Guid(4b2826fa4f637534ebedd76eb2cf6565) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/CCDStretch.cs using Guid(4b2826fa4f637534ebedd76eb2cf6565) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e6136880e0d5322fd360396e1d1cebd0') in 0.0114083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.016983 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Walk 2.fbx
+  artifactKey: Guid(b902ceed1016f504cb9949d5c7fd36f2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Walk 2.fbx using Guid(b902ceed1016f504cb9949d5c7fd36f2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '32fe3d6a67f906a89fe7224961ef30c1') in 0.2251852 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 159
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.002519 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Holding Hands.unity
+  artifactKey: Guid(45f325b7eef7b4c3dbb04f3c83398709) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Holding Hands.unity using Guid(45f325b7eef7b4c3dbb04f3c83398709) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be07b11860a310ddc73e9b8261ba996b') in 0.0524787 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/First Person Shooter.unity
+  artifactKey: Guid(133e8d48ba7914813954c2a5b5d4e8bd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/First Person Shooter.unity using Guid(133e8d48ba7914813954c2a5b5d4e8bd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b85da30843cef6027758eac24b93b4cf') in 0.0297283 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000421 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Boxing.unity
+  artifactKey: Guid(b85ace1101bfa4110b70af1c694c1745) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Boxing.unity using Guid(b85ace1101bfa4110b70af1c694c1745) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '282b7d465b0b27907ff95884d82b428e') in 0.0284557 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000412 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/CCD IK 2D.unity
+  artifactKey: Guid(ac6d72f62ff624a668172c39e3639634) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/CCD IK 2D.unity using Guid(ac6d72f62ff624a668172c39e3639634) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'caece17aab5d0f74f4a0a914bce169db') in 0.0715635 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Interaction Trigger.unity
+  artifactKey: Guid(583d03f8c5b5e4b30b67347ab343a511) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Interaction Trigger.unity using Guid(583d03f8c5b5e4b30b67347ab343a511) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '97aaaa1d45f62c840331d0eddcb6f222') in 0.1112192 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Physics Materials/Zero Friction.physicMaterial
+  artifactKey: Guid(a3fd0ffcf0d0a384ba3568687a96ab8e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Physics Materials/Zero Friction.physicMaterial using Guid(a3fd0ffcf0d0a384ba3568687a96ab8e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e51bdb06a88edd8e26e314e7c64f37cd') in 0.0197508 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Plugins/RootMotion/Baker/_DEMOS/Baked Clips/Clip 1_Baked.anim
+  artifactKey: Guid(3451f091c656bfc429396cc701ac5b8d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Baker/_DEMOS/Baked Clips/Clip 1_Baked.anim using Guid(3451f091c656bfc429396cc701ac5b8d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fcc5a594e50e01d0fee0ac88a17fe0b2') in 0.0343747 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_Integration/ReadyPlayerMe (Unity 2019.4.28f1, RPM v1.13.2, Oculus Integration).unitypackage
+  artifactKey: Guid(d20b8f1fb98ea19499251a11d99f5078) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_Integration/ReadyPlayerMe (Unity 2019.4.28f1, RPM v1.13.2, Oculus Integration).unitypackage using Guid(d20b8f1fb98ea19499251a11d99f5078) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2c4889e20626907ca19aef0ff7de94ae') in 0.0130715 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverLimb.cs
+  artifactKey: Guid(579cdedbac97d4a8fa6c00c94404c86c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverLimb.cs using Guid(579cdedbac97d4a8fa6c00c94404c86c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4b22bc22a903628cfe33ccce8b16cc80') in 0.0098569 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000557 seconds.
+  path: Assets/Plugins/RootMotion/Shared Scripts/QuaTools.cs
+  artifactKey: Guid(a5860b124f5b94f3fb04cf4180b7ad67) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Scripts/QuaTools.cs using Guid(a5860b124f5b94f3fb04cf4180b7ad67) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6519729c9e6b2fabdc8f1d118fa4f788') in 0.0244576 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.004321 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/VRIKInspector.cs
+  artifactKey: Guid(6677b87ab01b6d341b8dba26424ac1c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/VRIKInspector.cs using Guid(6677b87ab01b6d341b8dba26424ac1c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '60cb4702620a35ec15660b968efcfd64') in 0.0109258 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000125 seconds.
+  path: Assets/Plugins/RootMotion/Shared Scripts/V2Tools.cs
+  artifactKey: Guid(28fecd3bd2d91b84bb40145282fa8bf5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Scripts/V2Tools.cs using Guid(28fecd3bd2d91b84bb40145282fa8bf5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd64ac26d5e8906dd44043602789f6a9a') in 0.0128936 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKMapping.cs
+  artifactKey: Guid(ea73ef4abb3e747839d91973dd0bb3cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKMapping.cs using Guid(ea73ef4abb3e747839d91973dd0bb3cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3ea148ca45c4e77d0abb7151bc76279c') in 0.013174 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000382 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Boxing.controller
+  artifactKey: Guid(a3b2662b56ec9481e9e0327a30d7c02d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Boxing.controller using Guid(a3b2662b56ec9481e9e0327a30d7c02d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '90df552ac3d1b764bc09f4feb99e0b07') in 0.0287044 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/ArmIKInspector.cs
+  artifactKey: Guid(07bc62a41db738b488fc9430a0a20772) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/ArmIKInspector.cs using Guid(07bc62a41db738b488fc9430a0a20772) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eae97d78306385fac8a425b77048a8eb') in 0.0191068 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000218 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Components/AimIK.cs
+  artifactKey: Guid(5013856973b27429d937d256dc082f2e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Components/AimIK.cs using Guid(5013856973b27429d937d256dc082f2e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e5ef9d4938cc78ea438a0e7ab329859e') in 0.0178733 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/GrounderIK.png
+  artifactKey: Guid(7c84c5721b6d74a15ab63fe46effb886) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/GrounderIK.png using Guid(7c84c5721b6d74a15ab63fe46effb886) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4cf5667590bb78a448ba2c22da102bb0') in 0.0339979 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Plugins/RootMotion/Editor/Baker/HumanoidBakerInspector.cs
+  artifactKey: Guid(f8139af98945e154885b65eedbb102cc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/Baker/HumanoidBakerInspector.cs using Guid(f8139af98945e154885b65eedbb102cc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a27caf654b3076f91139f3a0c1fb2bae') in 0.0125516 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Constraints/ConstraintRotation.cs
+  artifactKey: Guid(a47eb259ef1b9403599c08fb1e457fcc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Constraints/ConstraintRotation.cs using Guid(a47eb259ef1b9403599c08fb1e457fcc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4145bb3a59cce60cadff7cf8d9575016') in 0.0107031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000326 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Inertia.unity
+  artifactKey: Guid(8064853db60c34f9d93fc3372647e7e9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Inertia.unity using Guid(8064853db60c34f9d93fc3372647e7e9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c5626239d775d74f7959a27108d3a209') in 0.0289796 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000224 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Offset Effector.unity
+  artifactKey: Guid(0ef9773715d234a1c826469b246b2209) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Offset Effector.unity using Guid(0ef9773715d234a1c826469b246b2209) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '31c3536fc1c1fc05711e1e6d48c837ed') in 0.0131019 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Two Handed Prop.unity
+  artifactKey: Guid(c7a1e7ad90d994a1c9e6970fc57b8417) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Two Handed Prop.unity using Guid(c7a1e7ad90d994a1c9e6970fc57b8417) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '61a43818f22dd019df38b46553391956') in 0.0273892 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Limb IK/LimbIK Bend Goal.unity
+  artifactKey: Guid(d87e6a87e0971f44a84b91db0b6258d2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Limb IK/LimbIK Bend Goal.unity using Guid(d87e6a87e0971f44a84b91db0b6258d2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b01970f5d72e1ec3736803f8a1a4f6af') in 0.0125753 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/VRIK Calibration (Mocap With Elbow Targets).unity
+  artifactKey: Guid(fff4c7d58b7625d4a8aa18aa0081d80b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/VRIK Calibration (Mocap With Elbow Targets).unity using Guid(fff4c7d58b7625d4a8aa18aa0081d80b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be87cf148497ba68146f25b98b3aff12') in 0.019796 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Rotation Limits/Turret.unity
+  artifactKey: Guid(3331caf4c834342f083a159e5ab50603) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Rotation Limits/Turret.unity using Guid(3331caf4c834342f083a159e5ab50603) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a6272fe82ebcff72a744a79dda460f19') in 0.0143921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/VRIK (Grounder).unity
+  artifactKey: Guid(61eee84f62d48a04bb3fdf1427bce05f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/VRIK (Grounder).unity using Guid(61eee84f62d48a04bb3fdf1427bce05f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ee6b90a9b149dbcb31c7646302b81943') in 0.0252002 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000092 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Penetration Avoidance.unity
+  artifactKey: Guid(888b8015bdd29f540b676314d9b6576e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Penetration Avoidance.unity using Guid(888b8015bdd29f540b676314d9b6576e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ee04c27f8b513b0a6052ea0c9c12b615') in 0.019316 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Simple Locomotion.controller
+  artifactKey: Guid(606149ac495284c39bd46888f724f940) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Simple Locomotion.controller using Guid(606149ac495284c39bd46888f724f940) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4f3c92e79fbedb5f054c855a894f63ab') in 0.0225631 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/FullBodyBipedIKInspector.cs
+  artifactKey: Guid(a1af94c10682a46c0849b487ad86dd40) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/FullBodyBipedIKInspector.cs using Guid(a1af94c10682a46c0849b487ad86dd40) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '87e7087e4f2701c4d3c5fc1e6058e629') in 0.0096739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000791 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKMappingSpine.cs
+  artifactKey: Guid(d268325743f394a8a8e524836dceecf1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKMappingSpine.cs using Guid(d268325743f394a8a8e524836dceecf1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'abfa756a003067d4b7acae271fc5e150') in 0.012809 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/GroundingInspector.cs
+  artifactKey: Guid(43cffbb650ededd4bbfb46bf19a74782) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/GroundingInspector.cs using Guid(43cffbb650ededd4bbfb46bf19a74782) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5e142008049da8e1803752f094898aea') in 0.0116596 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000198 seconds.
+  path: Assets/Plugins/RootMotion/Editor/Shared Demo Scripts/CameraControllerInspector.cs
+  artifactKey: Guid(b4af31e5f2e82444d80e3b3020689f59) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/Shared Demo Scripts/CameraControllerInspector.cs using Guid(b4af31e5f2e82444d80e3b3020689f59) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3e06f24147b73947765367c06f82c493') in 0.0131279 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Constraints/ConstraintPositionOffset.cs
+  artifactKey: Guid(e2d9a3e673645474bb6716a1c403e3b1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Constraints/ConstraintPositionOffset.cs using Guid(e2d9a3e673645474bb6716a1c403e3b1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'db47c5ea42feb6f8ce67d8a2b09483d8') in 0.0222437 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000126 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/InteractionSystem/InteractionEffector.cs
+  artifactKey: Guid(4046d96b4054144c0b0fe262b112932c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/InteractionSystem/InteractionEffector.cs using Guid(4046d96b4054144c0b0fe262b112932c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '333ff70e140daff1cd4693e85126065a') in 0.0129702 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000196 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_Integration/VRIK Photon Demo (Unity 2017.4.28f1, Oculus Integration, PUN 1.103).unitypackage
+  artifactKey: Guid(3edaef4aaaeea084281ebb3f7ea3102f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_Integration/VRIK Photon Demo (Unity 2017.4.28f1, Oculus Integration, PUN 1.103).unitypackage using Guid(3edaef4aaaeea084281ebb3f7ea3102f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a51be0237285c5f754c2cb805cbda4ae') in 0.0171293 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverArmInspector.cs
+  artifactKey: Guid(2096c71e8e55def4bafe5d7f1604ea55) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/IKSolverArmInspector.cs using Guid(2096c71e8e55def4bafe5d7f1604ea55) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4e6e17be60d5aaf624f780736239ca0b') in 0.011478 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverFullBodyBiped.cs
+  artifactKey: Guid(b06331060dc2744f495261b5eccb9ad9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverFullBodyBiped.cs using Guid(b06331060dc2744f495261b5eccb9ad9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0f8936a9ebbfc625481abe13c9016e66') in 0.0163175 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverAim.cs
+  artifactKey: Guid(4b9d7f152c7074f6ba84fdb7c6ee721c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverAim.cs using Guid(4b9d7f152c7074f6ba84fdb7c6ee721c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0cb88a2d4f26208c22333d7eb4caf7a5') in 0.0370201 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/VRIK (Moving Platform).unity
+  artifactKey: Guid(dc412329386244249a719a00b7632e14) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/VRIK (Moving Platform).unity using Guid(dc412329386244249a719a00b7632e14) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '81d1e34709a94ce90e911582e1b852d6') in 0.0217235 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/VRIK (Animated Locomotion).unity
+  artifactKey: Guid(20e7a82a9c260894cab875fd831bd5a7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/VRIK (Animated Locomotion).unity using Guid(20e7a82a9c260894cab875fd831bd5a7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ddf0cc9090a2ebacf526181f15419214') in 0.0237408 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Mapping To Ragdoll.unity
+  artifactKey: Guid(92d2f08133f9e43e3baf1be5c19efa98) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Mapping To Ragdoll.unity using Guid(92d2f08133f9e43e3baf1be5c19efa98) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b6104233636e7672a99db2cf0df172ed') in 0.0443308 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Recoil.unity
+  artifactKey: Guid(d48f3468e9a994c9ea6cee5166cf194d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Recoil.unity using Guid(d48f3468e9a994c9ea6cee5166cf194d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cd921443e5698e19048f0b08382b050f') in 0.0205405 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Carry Box.unity
+  artifactKey: Guid(0c1f1d575fa3e405d8214cda9f3e60ae) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Carry Box.unity using Guid(0c1f1d575fa3e405d8214cda9f3e60ae) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4fc123ce43cacaabed3e7c0845e6f540') in 0.0161688 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Ragdoll Utility.unity
+  artifactKey: Guid(87d20d0d91268468bb51673c2d887ee2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Ragdoll Utility.unity using Guid(87d20d0d91268468bb51673c2d887ee2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '33c269833aa48ff48d61ab2316dd8f30') in 0.02145 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Mech Bot Walk Forward.FBX
+  artifactKey: Guid(d64509b2dde084cefa0b990dab96e526) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Mech Bot Walk Forward.FBX using Guid(d64509b2dde084cefa0b990dab96e526) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '25bdc50e9a0beb399591e926a5626d25') in 0.0954959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 64
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Camera Controllers/CameraController.cs
+  artifactKey: Guid(85ef3e8d5c77f405d8ab70a643d6a2f3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Camera Controllers/CameraController.cs using Guid(85ef3e8d5c77f405d8ab70a643d6a2f3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5cf65d5ddafe3ac7f2e078cbef183a1e') in 0.012498 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001072 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Green.png
+  artifactKey: Guid(0f1e1f15e08646b4ba6ff67e94523a6c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Green.png using Guid(0f1e1f15e08646b4ba6ff67e94523a6c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c6694951c95b2a8f7d12f479265535e2') in 0.0610896 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001638 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Left.FBX
+  artifactKey: Guid(93390281635b84d8db904c0e66b9de99) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Left.FBX using Guid(93390281635b84d8db904c0e66b9de99) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd2ebb2d04139d1293ef1e3ff171c52a8') in 0.0481217 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 122
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Sand.mat
+  artifactKey: Guid(523bdc8357b5b4c0085f428e42283e9f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Sand.mat using Guid(523bdc8357b5b4c0085f428e42283e9f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cef9372377b9fd74ef2b4cccd65d9716') in 0.0287002 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000727 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Character Controllers/CharacterAnimationBase.cs
+  artifactKey: Guid(569c0702757374fa699636b2dc4aa1e2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Character Controllers/CharacterAnimationBase.cs using Guid(569c0702757374fa699636b2dc4aa1e2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a2cf6417564a3dfc17ca4fba2666e948') in 0.0164413 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000856 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Materials/face_color_map.mat
+  artifactKey: Guid(ca7d34d59a8424cc5a2fecb099a96a5c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Materials/face_color_map.mat using Guid(ca7d34d59a8424cc5a2fecb099a96a5c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0e5fbf53fe3cdbaa724704693c7e1eb6') in 0.0184892 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Green Grid.mat
+  artifactKey: Guid(7e451a94e6eaac34db05cedecc3e0202) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Green Grid.mat using Guid(7e451a94e6eaac34db05cedecc3e0202) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4060a26b4a7e4e6ea329fd9246a06980') in 0.0144171 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Laser.mat
+  artifactKey: Guid(440d6a9870aca7b4d94eebb649da8773) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Laser.mat using Guid(440d6a9870aca7b4d94eebb649da8773) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c9e40e76fa78ba0b7a2c85faff325d22') in 0.0157115 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Materials/body_color_map.mat
+  artifactKey: Guid(08a3af2fbc23c4bcaae0c29e0708051b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Materials/body_color_map.mat using Guid(08a3af2fbc23c4bcaae0c29e0708051b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '487b299423942eaa834d0f031af81352') in 0.0147703 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Green Smooth.mat
+  artifactKey: Guid(d7b90495f0f98874dbdbafc334023f9a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Green Smooth.mat using Guid(d7b90495f0f98874dbdbafc334023f9a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0449cf4626de5888502cabfae4be624b') in 0.0142208 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Down.FBX
+  artifactKey: Guid(f52d74a4dc0f04b1da61024b4a3f81b9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Down.FBX using Guid(f52d74a4dc0f04b1da61024b4a3f81b9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ffa75197d6a4d8d647873b5ea5bd4850') in 0.038726 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 122
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Props/Prefabs/MP-40.prefab
+  artifactKey: Guid(8de178d6cf9b04012b107cf1daea475c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Props/Prefabs/MP-40.prefab using Guid(8de178d6cf9b04012b107cf1daea475c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c3aec3e920b4108c84d5851c44fd9f25') in 0.0209802 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Smoke.mat
+  artifactKey: Guid(c7cf1644632654b25826f171555081f1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Smoke.mat using Guid(c7cf1644632654b25826f171555081f1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '087996c98c038cdddbc832cbff3083a1') in 0.0246174 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Back.FBX
+  artifactKey: Guid(a28bc0d5d74e942599e839179dae8546) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Back.FBX using Guid(a28bc0d5d74e942599e839179dae8546) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b3de79ecbab1ad18a0bde69334b36cb3') in 0.0540649 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 122
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Idle.FBX
+  artifactKey: Guid(266e8e95875a44f0aa086f6e752b4508) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Idle.FBX using Guid(266e8e95875a44f0aa086f6e752b4508) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '990dcf7d59fbe17f1923f28514e72789') in 0.0557705 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 122
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/AnimatorController3rdPerson.cs
+  artifactKey: Guid(898bc8d3a77f74e0b8cd466413a4b20d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/AnimatorController3rdPerson.cs using Guid(898bc8d3a77f74e0b8cd466413a4b20d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '95e4f25c0296385e342dfbea15d0d2d4') in 0.0290852 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000257 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Environments/Random Terrain.asset
+  artifactKey: Guid(0f409df061a234bde89a52ecd7e8463e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Environments/Random Terrain.asset using Guid(0f409df061a234bde89a52ecd7e8463e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b27ca5e910b013e93574ede87ac694d2') in 0.1967043 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/FABRIK Root/FABRIK Root.unity
+  artifactKey: Guid(8c3a06490bd824f38ba8dae3780a889c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/FABRIK Root/FABRIK Root.unity using Guid(8c3a06490bd824f38ba8dae3780a889c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c3b33990d20bf54a839c143aef02ffce') in 0.0270085 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Character Controllers/CharacterBase.cs
+  artifactKey: Guid(2869ec4c764fa4c24b4c2b1654fd316d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Character Controllers/CharacterBase.cs using Guid(2869ec4c764fa4c24b4c2b1654fd316d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f07f387bec102fd7e1f318b17ea78634') in 0.0132714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Misc/SlowMo.cs
+  artifactKey: Guid(1a3904f1ea7c846159c7892541ba85cd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Misc/SlowMo.cs using Guid(1a3904f1ea7c846159c7892541ba85cd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd0e8d7fa03b6cf65441b2170525049de') in 0.025603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.005511 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/Scripts/MechSpiderLeg.cs
+  artifactKey: Guid(ed6e75890d3ab4d4baef5ecd91784aba) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/Scripts/MechSpiderLeg.cs using Guid(ed6e75890d3ab4d4baef5ecd91784aba) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '478bcc669b946ac40be6b9518451afcd') in 0.0210963 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000298 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Textures/Smoke.tif
+  artifactKey: Guid(08f28e42a647e2a4cbd32e793359aa3c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Textures/Smoke.tif using Guid(08f28e42a647e2a4cbd32e793359aa3c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '10f807dbb372012e7e694f55f15325e4') in 0.0627348 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Viking Run.FBX
+  artifactKey: Guid(483d1fd2fddd24ffc8ea3f8bef918e47) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Viking Run.FBX using Guid(483d1fd2fddd24ffc8ea3f8bef918e47) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ae1edd68bc4f1c0d393da42b7fb037ef') in 0.0836176 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 66
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Character Controllers/CharacterThirdPerson.cs
+  artifactKey: Guid(d8f8cb876d2c742a9a5d9bfa03990ada) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Character Controllers/CharacterThirdPerson.cs using Guid(d8f8cb876d2c742a9a5d9bfa03990ada) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cb558ed67be10823f7106ba1d164a2d0') in 0.0468668 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/InteractionSystemTestGUI.cs
+  artifactKey: Guid(8cc0304f5a703416ebff81ad105ddf18) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/InteractionSystemTestGUI.cs using Guid(8cc0304f5a703416ebff81ad105ddf18) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7600b46e35ed065451fd2aa0436824c0') in 0.0504442 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000239 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/FBIKBoxing.cs
+  artifactKey: Guid(d2b4d13a962bb4d0e9a622c7f12937d7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/FBIKBoxing.cs using Guid(d2b4d13a962bb4d0e9a622c7f12937d7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ceb4f9e46c98ba2061b0f50e18913aee') in 0.0226467 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000563 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Dummy.FBX
+  artifactKey: Guid(959d14bf134f54a6e993fe6ca6e063c0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Dummy.FBX using Guid(959d14bf134f54a6e993fe6ca6e063c0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd4307ed52d4f029c87a9a1b8c81399fc') in 0.0663169 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 126
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Up.FBX
+  artifactKey: Guid(4ff109f53b9de440b87e4e3a9fa99892) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Up.FBX using Guid(4ff109f53b9de440b87e4e3a9fa99892) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '13cf53be13b238176e9766402b4c791e') in 0.4562557 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 122
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/OffsetEffector.cs
+  artifactKey: Guid(863f1c6a1b50e40cfa321c4b7bd7b004) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/OffsetEffector.cs using Guid(863f1c6a1b50e40cfa321c4b7bd7b004) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a827fb1743a9521742cc0e5c045f0b04') in 0.038042 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/PickUpBox.cs
+  artifactKey: Guid(f830b95040b7b41b48d41e56de363dfe) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/PickUpBox.cs using Guid(f830b95040b7b41b48d41e56de363dfe) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b61e9f391d72e2fc0bc6cbd002080b72') in 0.058156 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000084 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/KissingRig.cs
+  artifactKey: Guid(124812fe005074e3090d2734c12bd7e9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/KissingRig.cs using Guid(124812fe005074e3090d2734c12bd7e9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '04b25ecf7c682ea14ef6593b4e84ad8f') in 0.0107052 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000260 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/EffectorOffset.cs
+  artifactKey: Guid(c96ec8ee850b44337a19453c26b170ed) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/EffectorOffset.cs using Guid(c96ec8ee850b44337a19453c26b170ed) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6c9e716e54b2eadd8ff8f92b0bb918c1') in 0.0089019 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000256 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Black Smooth.mat
+  artifactKey: Guid(88532a819aae1c040be0f9988d58122d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Black Smooth.mat using Guid(88532a819aae1c040be0f9988d58122d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b73136fe21abfbf9f1a2f667b9a1a45') in 0.0138834 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000346 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/MechSpider.FBX
+  artifactKey: Guid(82208e5c7c5f0435f95611cf7eb61237) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/MechSpider.FBX using Guid(82208e5c7c5f0435f95611cf7eb61237) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '89fbb1f45ebc533aae0c88ed3d674c5d') in 0.7241318 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 60
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Misc/ApplicationQuit.cs
+  artifactKey: Guid(b2b7e342c712748b785bd6f84ed05e68) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Misc/ApplicationQuit.cs using Guid(b2b7e342c712748b785bd6f84ed05e68) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a4334da12678c5da1de728602e8db59b') in 0.0141792 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Mine Bot Walk Forward.FBX
+  artifactKey: Guid(e8b07d5cd888746fd8a00b1cc40c5cdb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Mine Bot Walk Forward.FBX using Guid(e8b07d5cd888746fd8a00b1cc40c5cdb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '68e99182f6ce07d8194499fdf04b4eb0') in 0.1513891 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 57
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/Scripts/VRIKCalibrationController.cs
+  artifactKey: Guid(4513e09e0185b9749bc91a9d562d73ff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/Scripts/VRIKCalibrationController.cs using Guid(4513e09e0185b9749bc91a9d562d73ff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '254871d4d17b42a95719b2fa4f53c7d0') in 0.0183237 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001285 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/InteractionDemo.cs
+  artifactKey: Guid(a6c1fe7250c0a4474b17dce2b640d1da) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/InteractionDemo.cs using Guid(a6c1fe7250c0a4474b17dce2b640d1da) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5f7fa140a9f3863b6303c2a5c1407320') in 0.0154572 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/Scripts/VRIKPlatform.cs
+  artifactKey: Guid(0a74728623a249645880c78a0ec69030) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/Scripts/VRIKPlatform.cs using Guid(0a74728623a249645880c78a0ec69030) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '63c552e6c869b61156c7b773e89d6d7a') in 0.0103703 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000117 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/RagdollUtilityDemo.cs
+  artifactKey: Guid(73d9168c07539433286485f01c12bf23) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/RagdollUtilityDemo.cs using Guid(73d9168c07539433286485f01c12bf23) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9d32c40c25dca8ce8f831735327f57fd') in 0.0106074 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/HoldingHands.cs
+  artifactKey: Guid(19f36a5a29ba54779bbe13c64fd30c69) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/HoldingHands.cs using Guid(19f36a5a29ba54779bbe13c64fd30c69) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a7bcfc28563a931a624c92fac3b360e2') in 0.0134736 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/Scripts/VRIKArmMocap.cs
+  artifactKey: Guid(6dd78a58cae96804baf3bbd2bd73caf1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/VRIK/Scripts/VRIKArmMocap.cs using Guid(6dd78a58cae96804baf3bbd2bd73caf1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4784baba1d7f605fb8425f168aa54560') in 0.0155529 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000110 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Limb IK/Scripts/BendGoal.cs
+  artifactKey: Guid(f0700f2a769ec49a598a1503c9f4ae13) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Limb IK/Scripts/BendGoal.cs using Guid(f0700f2a769ec49a598a1503c9f4ae13) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ab0e1330f0fd9b33142214252218b336') in 0.0137729 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Front.FBX
+  artifactKey: Guid(1347fe20fd4744fc38d0967e65e505d4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Front.FBX using Guid(1347fe20fd4744fc38d0967e65e505d4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6f6754f94c91d4e5e19b10660f751852') in 0.0863083 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 122
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Props/Prefabs/M4.prefab
+  artifactKey: Guid(5bfa9baba3ddb4460990c4c924f97919) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Props/Prefabs/M4.prefab using Guid(5bfa9baba3ddb4460990c4c924f97919) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a36243c4a86af80bde8697ae61383fa5') in 0.0710003 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 25
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Blue Smooth.mat
+  artifactKey: Guid(aec38ac1f2b4b994f9fe780ff5de7217) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Materials/Prototype Blue Smooth.mat using Guid(aec38ac1f2b4b994f9fe780ff5de7217) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cbebd70a2da3b3fbfd799afeaae35e72') in 0.0140877 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/TwoHandedProp.cs
+  artifactKey: Guid(117a949b668c14c44962eebac775f62c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/TwoHandedProp.cs using Guid(117a949b668c14c44962eebac775f62c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ac77074eed2983c74fbfc15321842f98') in 0.0117313 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000133 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Materials/eyes_color_map.mat
+  artifactKey: Guid(7cd93faf0379a454f8fab9a5b4cf5d2d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Materials/eyes_color_map.mat using Guid(7cd93faf0379a454f8fab9a5b4cf5d2d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '54e5ff00f058a61d57352ccc59b13ce7') in 0.0195516 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Blue.png
+  artifactKey: Guid(a728074dab499e0498b46729b7258ad9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Prototyping/Textures/Prototype Blue.png using Guid(a728074dab499e0498b46729b7258ad9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c530a33d633651fbbd839b14a995b8eb') in 0.0499513 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Swing Prop.controller
+  artifactKey: Guid(c6a41433f43f04320a84210d6839f609) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animator Controllers/Humanoid Swing Prop.controller using Guid(c6a41433f43f04320a84210d6839f609) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0af8335cf2abfbe5696e7573efcb305a') in 0.0174051 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000262 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Masks/Pilot Upperbody.mask
+  artifactKey: Guid(8705d95a91de64f5b920df36d2a781ef) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Masks/Pilot Upperbody.mask using Guid(8705d95a91de64f5b920df36d2a781ef) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a64d5046d4b6bb4bd38b964e000d6b34') in 0.0083669 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Textures/Minebot.tif
+  artifactKey: Guid(c857ad61959464bf0847a80adff1b9d8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Textures/Minebot.tif using Guid(c857ad61959464bf0847a80adff1b9d8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6dee906d92a25ca5dfae8fb25f831399') in 0.1331273 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Materials/Teddy_Eye.mat
+  artifactKey: Guid(34604f31e7357c640bccb727ace0f411) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Materials/Teddy_Eye.mat using Guid(34604f31e7357c640bccb727ace0f411) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '938e6032b6a7a515af9178befe030fe2') in 0.0303768 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_DIF.psd
+  artifactKey: Guid(a01325872100d2949951914e214c25ec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_DIF.psd using Guid(a01325872100d2949951914e214c25ec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0144971ea5b2bf838b4fdb4f2206b154') in 0.0485147 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Materials/Dummy0000.mat
+  artifactKey: Guid(8a758f41de96147d29c0b9d92ce2a3c5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Materials/Dummy0000.mat using Guid(8a758f41de96147d29c0b9d92ce2a3c5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'dcfe736eb3ef8645b98c37bae83a28f1') in 0.0375031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Textures/Pilot Head.tga
+  artifactKey: Guid(91fdea31dc5679b418f4489b2b4b2a1b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Textures/Pilot Head.tga using Guid(91fdea31dc5679b418f4489b2b4b2a1b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e3376b0d95e57ab8a3085c29463f3887') in 0.0630626 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Textures/MechPatrolbot.tif
+  artifactKey: Guid(925d3eefd08dd47739766c7b6dbfa048) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Textures/MechPatrolbot.tif using Guid(925d3eefd08dd47739766c7b6dbfa048) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2dd57e294f318fca727429a4167cdda5') in 0.0611499 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Masks/Dummy Bust.mask
+  artifactKey: Guid(e01d6d9bf235b45c385bb26610472a4c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Masks/Dummy Bust.mask using Guid(e01d6d9bf235b45c385bb26610472a4c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '693202b614d7a02ef856c41fd8a06887') in 0.0135324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Wolf Generic/Animator Controllers/Wolf.controller
+  artifactKey: Guid(f3b32549988c34fbd90fb6801fe5cf54) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Wolf Generic/Animator Controllers/Wolf.controller using Guid(f3b32549988c34fbd90fb6801fe5cf54) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '184f51be44cc96ec4eec423fae449414') in 0.0217053 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Body.mat
+  artifactKey: Guid(b7aea302419e848208876c3110d87629) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Pilot/Materials/Pilot Body.mat using Guid(b7aea302419e848208876c3110d87629) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8e24ef08f42c2bcdb7bacf514a6118cc') in 0.0174647 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Materials/Mine Bot.mat
+  artifactKey: Guid(be0a309963e2a4c2aadf9e7f0c6f67d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Materials/Mine Bot.mat using Guid(be0a309963e2a4c2aadf9e7f0c6f67d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '79682cb38d70ddc951efe45b6c300081') in 0.0204682 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_NM.png
+  artifactKey: Guid(2e0a0a413e874f14393a2e8a2ea459ad) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_NM.png using Guid(2e0a0a413e874f14393a2e8a2ea459ad) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '46fbbee5bf9a33b47c84755289b90698') in 0.0268801 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Textures/Viking Shield and Axe.tga
+  artifactKey: Guid(c01ad9ce88c224d5e99b7faf6fff86fa) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Viking/Textures/Viking Shield and Axe.tga using Guid(c01ad9ce88c224d5e99b7faf6fff86fa) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '77497057a41139ce6f5d493916704c22') in 0.0632246 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/Materials/Mech Spider.mat
+  artifactKey: Guid(d513bc147cb99443cac08125bc7b07a3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/Materials/Mech Spider.mat using Guid(d513bc147cb99443cac08125bc7b07a3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '87f4fbc6df0829bbc62603376fb3e253') in 0.0487846 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Baker/Baked Clips/AimIK/Walk RF_Aiming.anim
+  artifactKey: Guid(2653b06c3cad957408a9f42eaae5231f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Baker/Baked Clips/AimIK/Walk RF_Aiming.anim using Guid(2653b06c3cad957408a9f42eaae5231f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6b95c458859a509b4884df56e4fda6cf') in 0.0452447 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/Textures/Mech Spider.png
+  artifactKey: Guid(394db8ee07ba34085bf27386f56b799c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Mech Spider/Textures/Mech Spider.png using Guid(394db8ee07ba34085bf27386f56b799c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ff5ba85109af2cb74261f8d2b5e06c86') in 0.0503945 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001020 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Baker/Baked Clips/AimIK/Idle_Aiming.anim
+  artifactKey: Guid(2b284c020c8beaf44963874173eca41b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Baker/Baked Clips/AimIK/Idle_Aiming.anim using Guid(2b284c020c8beaf44963874173eca41b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0a1b7f5b9c8c727e462203d83d4dbb21') in 1.8043827 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/FBBIKArmBending.cs
+  artifactKey: Guid(e6c4fa4d3ae33fb44b29d48945f7a129) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/FBBIKArmBending.cs using Guid(e6c4fa4d3ae33fb44b29d48945f7a129) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2037ec9fe1a65335ff97b730019c7620') in 0.0178014 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Gizmos/GrounderBipedIK.png
+  artifactKey: Guid(c0b08042695f548e79a4e5c84112fe52) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Gizmos/GrounderBipedIK.png using Guid(c0b08042695f548e79a4e5c84112fe52) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '25a2e5d60f3707056646a0486b5b67cb') in 0.0269665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Posers/Poser.cs
+  artifactKey: Guid(5c8218556cda043adb17da42f8151df0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Posers/Poser.cs using Guid(5c8218556cda043adb17da42f8151df0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5e1e3c77ed772436bdb94f0dc0cffa5f') in 0.0185113 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_Integration/VRIK Animated Locomotion-XR Plugin (Unity2020.3.33f1).unitypackage
+  artifactKey: Guid(796b9b2a6f14f4c4bbece3dd12391be5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_Integration/VRIK Animated Locomotion-XR Plugin (Unity2020.3.33f1).unitypackage using Guid(796b9b2a6f14f4c4bbece3dd12391be5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6328734ade59c6f35d648ea77e0739a4') in 0.0554559 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001087 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/Scripts/MechSpider.cs
+  artifactKey: Guid(5e38d8e43dbfd42c2bbdb924c89c44d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/Scripts/MechSpider.cs using Guid(5e38d8e43dbfd42c2bbdb924c89c44d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bfefecd4c54b2e52c0f8e6ce42de9f4e') in 0.0135114 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000691 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/FinalIK User Manual.pdf
+  artifactKey: Guid(7ef58c8cd22c3461180e62ac068acdc4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/FinalIK User Manual.pdf using Guid(7ef58c8cd22c3461180e62ac068acdc4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '74a881f9bef1b87ba063794de2660d77') in 0.0118436 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolver.cs
+  artifactKey: Guid(2613038c163cb4eb4b8ca6f6b9021588) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolver.cs using Guid(2613038c163cb4eb4b8ca6f6b9021588) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b2636c302d3a73614ff2c09b9cee42d9') in 0.0098747 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000447 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_Integration/Steam VR (Unity 2017.4.28f1, SteamVR Plugin v2.6.1).unitypackage
+  artifactKey: Guid(57ddc43ace113674392034825a54600a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_Integration/Steam VR (Unity 2017.4.28f1, SteamVR Plugin v2.6.1).unitypackage using Guid(57ddc43ace113674392034825a54600a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f14819fbb411d7840dce1b5671c3651f') in 0.0177126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Third Person Shooter.unity
+  artifactKey: Guid(aa33116ee83374550a1567c7933bc758) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Third Person Shooter.unity using Guid(aa33116ee83374550a1567c7933bc758) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3ef60f753dd1696224aed42efb79d993') in 0.0540778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Animator Controllers/Mine Bot.controller
+  artifactKey: Guid(b8e766ffcd8cb44fea3ff1a7189cf35a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Angry Bots Generic/Animator Controllers/Mine Bot.controller using Guid(b8e766ffcd8cb44fea3ff1a7189cf35a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a1335338c573a5d543f6eeb49b34ea31') in 0.0288423 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000095 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverFullBody.cs
+  artifactKey: Guid(5a0f2e3f14c5d4b7b8ed722e50626211) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverFullBody.cs using Guid(5a0f2e3f14c5d4b7b8ed722e50626211) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '676651872fcb5b221d688008c5b4f1ae') in 0.0160866 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001729 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Kissing Rig.unity
+  artifactKey: Guid(d0377e8a32b944328bf2c301c8265a73) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Kissing Rig.unity using Guid(d0377e8a32b944328bf2c301c8265a73) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b5cdb24bbfd96e4fa8802e275bcd1949') in 0.033717 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001303 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/SampleScene.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bedafc4e40e7984951aa42397071b17f') in 0.042634 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000139 seconds.
+  path: Assets/Plugins/RootMotion/Editor/Shared Scripts/SerializedContent.cs
+  artifactKey: Guid(fa9bdb02a53b1450c8f474d42de57950) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/Shared Scripts/SerializedContent.cs using Guid(fa9bdb02a53b1450c8f474d42de57950) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd84928f21c444431c5ce2c140fd1ab91') in 0.0734765 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.005176 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Materials/Dummy Ghost.mat
+  artifactKey: Guid(4a91f2f2fa6c34023a979b7c09f122fb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Dummy/Materials/Dummy Ghost.mat using Guid(4a91f2f2fa6c34023a979b7c09f122fb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb2874fe77bac7e05a6aa03fc6724c56') in 0.4156737 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/FPSCharacter.cs
+  artifactKey: Guid(c2f6cdcc8d33545af81dd246de448e9d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/FPSCharacter.cs using Guid(c2f6cdcc8d33545af81dd246de448e9d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '049bf6244b06b7402232a9f13359cdee') in 0.0207139 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/HitReactionVRIK.cs
+  artifactKey: Guid(01147feb37a92684a9c362eb43225c67) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/HitReactionVRIK.cs using Guid(01147feb37a92684a9c362eb43225c67) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f7705b0cfddade1f6c456573c8f94516') in 0.0403115 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000404 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Character Controllers/UserControlThirdPerson.cs
+  artifactKey: Guid(bc555ffe423d44c2f983615b1af3cef4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Scripts/Character Controllers/UserControlThirdPerson.cs using Guid(bc555ffe423d44c2f983615b1af3cef4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f3a7de6896d29a209f88dc2564902678') in 0.0273074 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_Eye.psd
+  artifactKey: Guid(d351870f1e11a0d4aa934a49b25aded7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Characters/Teddy/Textures/Teddy_Eye.psd using Guid(d351870f1e11a0d4aa934a49b25aded7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fce02c3da0a8a057cafa90e3d1fa0ae9') in 0.0246985 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000156 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Interaction Animations/Door/Door Close.anim
+  artifactKey: Guid(e976c57cf649541e1ba3fd0833d9a489) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Assets/Interaction Animations/Door/Door Close.anim using Guid(e976c57cf649541e1ba3fd0833d9a489) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aeddc99df2b7788fb1e1d37f680c884f') in 0.0203686 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverFABRIK.cs
+  artifactKey: Guid(ebaef965ad4344c66afa96b93bc53c7a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/IK Solvers/IKSolverFABRIK.cs using Guid(ebaef965ad4344c66afa96b93bc53c7a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd3c4ad21f6ebc1db14251994bb236c03') in 0.0648581 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000182 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Body Tilt.unity
+  artifactKey: Guid(15dd3a3d1606b41ab8169e92e914a946) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Body Tilt.unity using Guid(15dd3a3d1606b41ab8169e92e914a946) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '45dcb2d411ad6eaf8e052cb6cc2b24a9') in 0.0172465 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Plugins/RootMotion/Baker/_DEMOS/Humanoid Baker Clip Sampler.controller
+  artifactKey: Guid(24d41cb619dc9dc42bf10705eb128c97) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Baker/_DEMOS/Humanoid Baker Clip Sampler.controller using Guid(24d41cb619dc9dc42bf10705eb128c97) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '980de9b83ea064b04eda14d05a013f8f') in 0.0270752 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/FBIKHandsOnProp.cs
+  artifactKey: Guid(ec5a53b0c81f7774aabb2eec99071ea3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/FBIKHandsOnProp.cs using Guid(ec5a53b0c81f7774aabb2eec99071ea3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0862529037ff6a1a14e37c760a510520') in 0.0122272 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Hands_Pack/Materials/Hands_Unity5.mat
+  artifactKey: Guid(d3f059d4288266a4f83f3adb35068cc6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Hands_Pack/Materials/Hands_Unity5.mat using Guid(d3f059d4288266a4f83f3adb35068cc6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'daccc06059cb5e2f5f95e9e2c2ad3c0f') in 0.3153107 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/PendulumExample.cs
+  artifactKey: Guid(a4e2a7601da0546edbfe147eb9f95826) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/FBBIK/Scripts/PendulumExample.cs using Guid(a4e2a7601da0546edbfe147eb9f95826) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c59e4bc0e53036813d26334af05ba8b7') in 0.0107219 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000151 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/Scripts/MechSpiderController.cs
+  artifactKey: Guid(dfca8416545ee44e6b71f34d93313b69) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/CCD IK/Scripts/MechSpiderController.cs using Guid(dfca8416545ee44e6b71f34d93313b69) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '58bb3a9424cfcb565d4a69fd497ab66a') in 0.0127852 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Breathe.FBX
+  artifactKey: Guid(a93a4e65ce9cf4f9696d7a46ad73d299) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Shared Demo Assets/Humanoid Animations/Aim MP-40/Aim MP-40 Standing Breathe.FBX using Guid(a93a4e65ce9cf4f9696d7a46ad73d299) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8353915f8f1d849f8c3514c3eb1812ce') in 0.0473411 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 122
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Plugins/RootMotion/Editor/FinalIK/LimbIKInspector.cs
+  artifactKey: Guid(f0d1da4d6345d4ebbb58a7fbdb461e88) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/Editor/FinalIK/LimbIKInspector.cs using Guid(f0d1da4d6345d4ebbb58a7fbdb461e88) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fe684f82949feb6031dd8908d0e7995b') in 0.0120561 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Tools/Inertia.cs
+  artifactKey: Guid(22a01f59b6ac94f1b95f51f60eff7eeb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Tools/Inertia.cs using Guid(22a01f59b6ac94f1b95f51f60eff7eeb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e36b1e1bd86d7733eb3df20c0b8bf663') in 0.0218753 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.005919 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/Grounder/GrounderIK.cs
+  artifactKey: Guid(65ace204533ef4c24ac80f11ef8ee8ea) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/Grounder/GrounderIK.cs using Guid(65ace204533ef4c24ac80f11ef8ee8ea) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5abcbd2871914f5ecdc124ecc9b5f3c9') in 0.063938 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Plugins/RootMotion/FinalIK/_DEMOS/Grounder/Grounder.unity
+  artifactKey: Guid(9bc02b49b041b414d982dde33b24d7f8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Plugins/RootMotion/FinalIK/_DEMOS/Grounder/Grounder.unity using Guid(9bc02b49b041b414d982dde33b24d7f8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '70223202b523cb8180e719923067209f') in 0.1555324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Hands_Pack/Hands_Scene/ReflectionProbe-0.exr
+  artifactKey: Guid(669bdaeacab92b04993f214418945ba3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Hands_Pack/Hands_Scene/ReflectionProbe-0.exr using Guid(669bdaeacab92b04993f214418945ba3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3345f2b59f9589e760bbdedb49ed6be8') in 0.2372887 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
