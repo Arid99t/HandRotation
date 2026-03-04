@@ -1,0 +1,2 @@
+e:\HandRotation\HandRotation\obj\Debug\Assembly-CSharp-firstpass.csproj.AssemblyReference.cache
+e:\HandRotation\HandRotation\obj\Debug\Assembly-CSharp-firstpass.csproj.CoreCompileInputs.cache

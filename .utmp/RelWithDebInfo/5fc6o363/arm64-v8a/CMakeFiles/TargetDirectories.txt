@@ -1,0 +1,5 @@
+E:/HandRotation/HandRotation/.utmp/RelWithDebInfo/5fc6o363/arm64-v8a/CMakeFiles/edit_cache.dir
+E:/HandRotation/HandRotation/.utmp/RelWithDebInfo/5fc6o363/arm64-v8a/CMakeFiles/rebuild_cache.dir
+E:/HandRotation/HandRotation/.utmp/RelWithDebInfo/5fc6o363/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+E:/HandRotation/HandRotation/.utmp/RelWithDebInfo/5fc6o363/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+E:/HandRotation/HandRotation/.utmp/RelWithDebInfo/5fc6o363/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

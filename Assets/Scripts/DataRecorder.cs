@@ -1,7 +1,9 @@
 using UnityEngine;
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
+using System.Text;
 
 public class DataRecorder : MonoBehaviour
 {
@@ -30,19 +32,12 @@ public class DataRecorder : MonoBehaviour
         public string experimentState;
         public int trialPhase;
         public int stepNumber;
+        public int totalStepNumber;
         public float timer;
         public int analogueReading;
         public float analogueCylinderScale;
         public float changingCylinderScale;
-    }
-
-    [Serializable]
-    private class DataWrapper
-    {
-        public string recordingDate;
-        public string recordingTime;
-        public int totalEntries;
-        public List<DataEntry> entries;
+        public float disappearingCylinderScale;
     }
 
     void Start()
@@ -55,7 +50,21 @@ public class DataRecorder : MonoBehaviour
 
         if (encoderReceiver == null)
         {
-            encoderReceiver = FindAnyObjectByType<EncoderReceiver>();
+            // Prefer the same EncoderReceiver used by ExperimentManager.
+            if (experimentManager != null && experimentManager.encoderReceiver != null)
+            {
+                encoderReceiver = experimentManager.encoderReceiver;
+            }
+            else
+            {
+                encoderReceiver = FindAnyObjectByType<EncoderReceiver>();
+            }
+        }
+
+        // If objects are inactive at startup, FindAnyObjectByType may fail.
+        if (encoderReceiver == null)
+        {
+            encoderReceiver = FindEncoderReceiverIncludingInactive();
         }
 
         if (experimentManager == null)
@@ -73,10 +82,33 @@ public class DataRecorder : MonoBehaviour
         Debug.Log($"DataRecorder: Recording started, encoderReceiver on '{(encoderReceiver != null ? encoderReceiver.gameObject.name : "NULL")}'");
     }
 
+    EncoderReceiver FindEncoderReceiverIncludingInactive()
+    {
+#if UNITY_2023_1_OR_NEWER
+        EncoderReceiver[] receivers = FindObjectsByType<EncoderReceiver>(
+            FindObjectsInactive.Include,
+            FindObjectsSortMode.None);
+#else
+        EncoderReceiver[] receivers = Resources.FindObjectsOfTypeAll<EncoderReceiver>();
+#endif
+        foreach (EncoderReceiver receiver in receivers)
+        {
+            if (receiver == null) continue;
+            if (!receiver.gameObject.scene.IsValid()) continue;
+            return receiver;
+        }
+
+        return null;
+    }
+
     void Update()
     {
         if (!isRecording) return;
         if (experimentManager == null || encoderReceiver == null) return;
+
+        // Skip recording during training (Trial) phase
+        if (experimentManager.CurrentState == ExperimentManager.ExperimentState.Trial)
+            return;
 
         recordTimer += Time.deltaTime;
 
@@ -97,10 +129,12 @@ public class DataRecorder : MonoBehaviour
             experimentState = experimentManager.CurrentState.ToString(),
             trialPhase = experimentManager.CurrentTrialPhase,
             stepNumber = experimentManager.CurrentStep,
+            totalStepNumber = experimentManager.TotalStep,
             timer = experimentManager.StepTimer,
             analogueReading = encoderReceiver.EncoderValue,
             analogueCylinderScale = encoderReceiver.CurrentScale,
-            changingCylinderScale = experimentManager.ChangingCylinderScale
+            changingCylinderScale = experimentManager.ChangingCylinderScale,
+            disappearingCylinderScale = experimentManager.DisappearingCylinderScale
         };
 
         dataEntries.Add(entry);
@@ -113,7 +147,7 @@ public class DataRecorder : MonoBehaviour
 
     void OnApplicationQuit()
     {
-        SaveDataToDesktop();
+        SaveCsvToDesktop();
     }
 
     void OnDestroy()
@@ -121,11 +155,11 @@ public class DataRecorder : MonoBehaviour
         // Also save when the object is destroyed (scene change, etc.)
         if (dataEntries.Count > 0)
         {
-            SaveDataToDesktop();
+            SaveCsvToDesktop();
         }
     }
 
-    void SaveDataToDesktop()
+    void SaveCsvToDesktop()
     {
         if (dataEntries.Count == 0)
         {
@@ -135,44 +169,50 @@ public class DataRecorder : MonoBehaviour
 
         isRecording = false;
 
-        // Create wrapper with metadata
-        DataWrapper wrapper = new DataWrapper
-        {
-            recordingDate = DateTime.Now.ToString("yyyy-MM-dd"),
-            recordingTime = DateTime.Now.ToString("HH:mm:ss"),
-            totalEntries = dataEntries.Count,
-            entries = dataEntries
-        };
+        StringBuilder csv = new StringBuilder();
+        csv.AppendLine("index,time,experimentState,trialPhase,stepNumber,totalStepNumber,timer,analogueReading,analogueCylinderScale,changingCylinderScale,disappearingCylinderScale");
 
-        // Convert to JSON
-        string json = JsonUtility.ToJson(wrapper, true);
+        for (int i = 0; i < dataEntries.Count; i++)
+        {
+            DataEntry e = dataEntries[i];
+            csv.Append(e.index.ToString(CultureInfo.InvariantCulture)).Append(",");
+            csv.Append(e.time.ToString("0.######", CultureInfo.InvariantCulture)).Append(",");
+            csv.Append(EscapeCsv(e.experimentState)).Append(",");
+            csv.Append(e.trialPhase.ToString(CultureInfo.InvariantCulture)).Append(",");
+            csv.Append(e.stepNumber.ToString(CultureInfo.InvariantCulture)).Append(",");
+            csv.Append(e.totalStepNumber.ToString(CultureInfo.InvariantCulture)).Append(",");
+            csv.Append(e.timer.ToString("0.######", CultureInfo.InvariantCulture)).Append(",");
+            csv.Append(e.analogueReading.ToString(CultureInfo.InvariantCulture)).Append(",");
+            csv.Append(e.analogueCylinderScale.ToString("0.######", CultureInfo.InvariantCulture)).Append(",");
+            csv.Append(e.changingCylinderScale.ToString("0.######", CultureInfo.InvariantCulture)).Append(",");
+            csv.Append(e.disappearingCylinderScale.ToString("0.######", CultureInfo.InvariantCulture)).AppendLine();
+        }
 
         // Get desktop path
         string desktopPath = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
         string timestamp = DateTime.Now.ToString("yyyy-MM-dd_HH-mm-ss");
-        string fileName = $"CylinderExperiment_{timestamp}.json";
+        string fileName = $"CylinderExperiment_{timestamp}.csv";
         string fullPath = Path.Combine(desktopPath, fileName);
 
         try
         {
-            File.WriteAllText(fullPath, json);
-            Debug.Log($"DataRecorder: Data saved to {fullPath}");
-            Debug.Log($"DataRecorder: Total entries recorded: {dataEntries.Count}");
+            File.WriteAllText(fullPath, csv.ToString());
+            Debug.Log("DataRecorder: CSV saved to " + fullPath + " (" + dataEntries.Count + " entries)");
         }
         catch (Exception e)
         {
-            Debug.LogError($"DataRecorder: Failed to save data - {e.Message}");
+            Debug.LogError("DataRecorder: Failed to save CSV - " + e.Message);
 
             // Try saving to persistent data path as fallback
             string fallbackPath = Path.Combine(Application.persistentDataPath, fileName);
             try
             {
-                File.WriteAllText(fallbackPath, json);
-                Debug.Log($"DataRecorder: Data saved to fallback location: {fallbackPath}");
+                File.WriteAllText(fallbackPath, csv.ToString());
+                Debug.Log("DataRecorder: CSV saved to fallback location: " + fallbackPath);
             }
             catch (Exception e2)
             {
-                Debug.LogError($"DataRecorder: Fallback save also failed - {e2.Message}");
+                Debug.LogError("DataRecorder: Fallback save also failed - " + e2.Message);
             }
         }
 
@@ -183,10 +223,23 @@ public class DataRecorder : MonoBehaviour
     // Public method to manually trigger save
     public void ManualSave()
     {
-        SaveDataToDesktop();
+        SaveCsvToDesktop();
         // Restart recording after manual save
         isRecording = true;
         experimentStartTime = Time.time;
         entryIndex = 0;
+    }
+
+    static string EscapeCsv(string value)
+    {
+        if (string.IsNullOrEmpty(value)) return string.Empty;
+
+        bool needsQuotes = value.Contains(",") || value.Contains("\"") || value.Contains("\n") || value.Contains("\r");
+        if (value.Contains("\""))
+        {
+            value = value.Replace("\"", "\"\"");
+        }
+
+        return needsQuotes ? "\"" + value + "\"" : value;
     }
 }

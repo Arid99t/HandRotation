@@ -1,0 +1,25 @@
+<libraries>
+  <library
+      name=":@@:unityLibrary::release"
+      project=":unityLibrary"/>
+  <library
+      name="__local_aars__:E:\HandRotation\HandRotation\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\libs\unity-classes.jar:unspecified@jar"
+      jars="E:\HandRotation\HandRotation\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\libs\unity-classes.jar"
+      resolved="__local_aars__:E:\HandRotation\HandRotation\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\libs\unity-classes.jar:unspecified"/>
+  <library
+      name=":@@:unityLibrary:xrmanifest.androidlib::release"
+      project=":unityLibrary:xrmanifest.androidlib"/>
+  <library
+      name="androidx.games:games-frame-pacing:1.10.0@aar"
+      jars="E:\GradleCache\caches\transforms-3\268849a49ea9eb2bba6f4e0ac95bfd63\transformed\jetified-games-frame-pacing-1.10.0\jars\classes.jar"
+      resolved="androidx.games:games-frame-pacing:1.10.0"
+      folder="E:\GradleCache\caches\transforms-3\268849a49ea9eb2bba6f4e0ac95bfd63\transformed\jetified-games-frame-pacing-1.10.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+</libraries>
