@@ -1246,7 +1246,8 @@ public class ExperimentManager : MonoBehaviour
 
     bool IsSpacePressedThisFrame()
     {
-        // Try new Input System
+#if ENABLE_INPUT_SYSTEM
+        // Try new Input System when the package is installed and enabled.
         try
         {
             var keyboard = UnityEngine.InputSystem.Keyboard.current;
@@ -1257,8 +1258,10 @@ public class ExperimentManager : MonoBehaviour
             }
         }
         catch { }
+#endif
 
-        // Try legacy Input Manager
+#if ENABLE_LEGACY_INPUT_MANAGER
+        // Fall back to the legacy Input Manager for this project configuration.
         try
         {
             if (Input.GetKeyDown(KeyCode.Space))
@@ -1268,6 +1271,7 @@ public class ExperimentManager : MonoBehaviour
             }
         }
         catch { }
+#endif
 
         return false;
     }
@@ -1826,13 +1830,11 @@ public class ExperimentManager : MonoBehaviour
                 ? encoderReceiver.disappearingScaleRange
                 : analogRange;
             float safeRange = Mathf.Max(configuredRange, 0.0001f);
-            // Use movement relative to the captured disappearing-cylinder baseline
-            // so sensitivity changes remain noticeable even when absolute encoder
-            // values are large.
+            // Drive the disappearing cylinder from the actual encoder reading
+            // so the response is symmetric around the displayed zero value.
             float currentRawValue = encoderReceiver.RawEncoderValueFloat;
-            float relativeEncoderDelta = currentRawValue - disappearingInitialRawValue;
             float sensitivity = Mathf.Max(0.01f, encoderReceiver.disappearingScaleSensitivity);
-            float baseNormalized = Mathf.Clamp01(Mathf.Abs(relativeEncoderDelta) / safeRange);
+            float baseNormalized = Mathf.Clamp01(Mathf.Abs(currentRawValue) / safeRange);
             float responseExponent = 1f / sensitivity;
             float normalized = Mathf.Pow(baseNormalized, responseExponent);
             float encoderScale = Mathf.Lerp(scaleMax, scaleMin, normalized);

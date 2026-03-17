@@ -15,7 +15,6 @@ public class EncoderReceiver : MonoBehaviour
     public float maxScale = 35f;
     public float encoderMinThreshold = 10f;   // Encoder value at which scale starts increasing
     public float encoderMaxThreshold = 120f;  // Encoder value at which scale reaches max
-
     [Header("Smoothing")]
     public float smoothSpeed = 1f;  // Higher = faster transition
     public bool useSmoothing = true;
@@ -79,7 +78,7 @@ public class EncoderReceiver : MonoBehaviour
 
         if (applyScaleAndRotation)
         {
-            transform.localScale = new Vector3(baseScale, 0.2f, baseScale);
+            transform.localScale = new Vector3(maxScale, 0.2f, maxScale);
         }
 
         StartUDP();
@@ -89,7 +88,7 @@ public class EncoderReceiver : MonoBehaviour
     {
         if (currentScale <= 0f || float.IsNaN(currentScale))
         {
-            currentScale = baseScale;
+            currentScale = maxScale;
         }
 
         if (targetScale <= 0f || float.IsNaN(targetScale))
@@ -164,11 +163,11 @@ public class EncoderReceiver : MonoBehaviour
 
     void Update()
     {
-        // Use offset-adjusted value so CaptureEncoderOffset() actually resets the working zero.
-        float currentEncoderValue = EncoderValueFloat;
+        // Use the actual encoder reading so scale is symmetric around the displayed zero value.
+        float currentEncoderValue = RawEncoderValueFloat;
         float encoderSpan = Mathf.Max(encoderMaxThreshold - encoderMinThreshold, 0.0001f);
         float normalizedEncoder = Mathf.Clamp01((Mathf.Abs(currentEncoderValue) - encoderMinThreshold) / encoderSpan);
-        targetScale = Mathf.Lerp(baseScale, maxScale, normalizedEncoder);
+        targetScale = Mathf.Lerp(maxScale, baseScale, normalizedEncoder);
 
         if (useSmoothing)
         {

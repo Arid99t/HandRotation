@@ -172,7 +172,7 @@ public class StepEndDataRecorder : MonoBehaviour
             stepNumber = experimentManager.CurrentStep,
             totalStepNumber = experimentManager.TotalStep,
             timer = experimentManager.StepTimer,
-            analogueReading = encoderReceiver.EncoderValue,
+            analogueReading = encoderReceiver.RawEncoderValue,
             analogueCylinderScale = encoderReceiver.CurrentScale,
             changingCylinderScale = experimentManager.ChangingCylinderScale,
             disappearingCylinderScale = experimentManager.DisappearingCylinderScale

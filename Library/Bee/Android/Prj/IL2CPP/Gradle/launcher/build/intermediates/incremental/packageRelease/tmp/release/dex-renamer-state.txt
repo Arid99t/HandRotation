@@ -1,7 +1,0 @@
-#Sat Feb 07 15:07:51 GMT 2026
-base.1=E\:\\HandRotation\\HandRotation\\Library\\Bee\\Android\\Prj\\IL2CPP\\Gradle\\launcher\\build\\intermediates\\global_synthetics_dex\\release\\mergeReleaseGlobalSynthetics\\classes.dex
-path.1=classes.dex
-base.0=E\:\\HandRotation\\HandRotation\\Library\\Bee\\Android\\Prj\\IL2CPP\\Gradle\\launcher\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
-renamed.1=classes2.dex
-renamed.0=classes.dex
-path.0=classes.dex
